@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+
+
+    <form action="">
+        <h2>Form Validation</h2>
+        <p class="alert"></p>
+
+        <div>
+            <input type="text" name="username" id="username" placeholder="Username">
+            <small>Username must be alphanumeric and contain 5-12 characters</small>
+        </div>
+
+        <div>
+            <input type="email" name="email" id="email" placeholder="Email">
+            <small>Email must be a valid address, e.g test@test.com</small>
+        </div>
+
+        <div>
+            <input type="password" name="password" id="password" placeholder="Password">
+            <small>Password must be alphanumeric (@, _and - are also allowed) and be 8-20 characters</small>
+        </div>
+
+        <div>
+            <input type="number" name="telephone" id="telephone" placeholder="Telephone">
+            <small>Telephone must be a valid UZB telephone number (+998 99 123 45 67)</small>
+        </div>
+
+        <div>
+            <button id="submit-btn" type="submit">Submit</button>
+        </div>
+    </form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
